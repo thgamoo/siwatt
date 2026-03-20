@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #B4722A;
+  --color-brand-dark: #965E20;
+  --color-brand-light: #F5EBD8;
+  --color-brand-text: #7A4A10;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Noto Serif KR', serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background: #FDFBF7;
+  color: #2D2417;
+  min-height: 100dvh;
+  margin: 0;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}

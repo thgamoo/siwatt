@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "today": "오늘의 카드",
+    "timeline": "타임라인",
+    "bookmarks": "북마크"
+  },
+  "progress": {
+    "label": "학습 진행도"
+  },
+  "card": {
+    "keyFact": "핵심 사실",
+    "startQuiz": "퀴즈 풀기",
+    "passed": "완료 ✓",
+    "nextTomorrow": "내일 다음 카드가 열립니다",
+    "bookmark": "북마크",
+    "unbookmark": "북마크 해제"
+  },
+  "locked": {
+    "daysLeft": "{{days}}일 후 열립니다",
+    "passQuiz": "퀴즈를 통과하면 열립니다"
+  },
+  "quiz": {
+    "question": "문제 {{current}} / {{total}}",
+    "retry": "다시 시도해보세요!"
+  },
+  "timeline": {
+    "title": "히타이트 타임라인",
+    "range": "BC 1750 → BC 700"
+  },
+  "bookmarksPage": {
+    "title": "북마크",
+    "empty": "카드에서 ★를 눌러 저장하세요"
+  }
+}

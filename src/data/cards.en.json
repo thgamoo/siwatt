@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "chapter": "Origins",
+    "title": "What Was the Hittite Empire?",
+    "period": "1750–1180 BC",
+    "body": "The Hittites were an ancient empire that flourished from approximately 1750 to 1180 BC, centered in Anatolia (modern-day central Turkey). As one of the earliest recorded peoples to speak an Indo-European language, they dominated the ancient Near East alongside Mesopotamian civilizations.",
+    "fact": "The Hittite language is one of the oldest attested Indo-European written languages.",
+    "quiz": [
+      {
+        "question": "In which modern country was the heartland of the Hittite Empire located?",
+        "options": ["Iran", "Iraq", "Turkey", "Syria"],
+        "answer": 2
+      },
+      {
+        "question": "What language family did the Hittites belong to?",
+        "options": ["Semitic", "Indo-European", "Turkic", "Dravidian"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "chapter": "Origins",
+    "title": "Ethnic Origins of the Hittites",
+    "period": "2000–1750 BC",
+    "body": "The Hittites were an Indo-European people who migrated into Anatolia around 2000 BC. They settled by absorbing the culture of the indigenous Hatti people who originally inhabited the region. The name 'Hittite' itself derives from the native Hatti, making it a unique case where conquerors adopted the name of the conquered.",
+    "fact": "The Hittites adopted the name of the indigenous Hatti people for their own kingdom.",
+    "quiz": [
+      {
+        "question": "Approximately when did the Hittites migrate into Anatolia?",
+        "options": ["Around 3000 BC", "Around 2000 BC", "Around 1000 BC", "Around 500 BC"],
+        "answer": 1
+      },
+      {
+        "question": "Where does the name 'Hittite' originate from?",
+        "options": ["A Mesopotamian place name", "The indigenous Hatti people", "Egyptian records", "Greek mythology"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "chapter": "Origins",
+    "title": "The Hittite Language and Writing Systems",
+    "period": "1650–1180 BC",
+    "body": "Hittite is the principal language of the Anatolian branch of the Indo-European language family. It was deciphered in 1915 by Czech scholar Bedřich Hrozný. The Hittites employed a dual writing system: Akkadian cuneiform for official documents, and their own Luwian hieroglyphs for monumental inscriptions.",
+    "fact": "Bedřich Hrozný was the first to prove in 1915 that the Hittite language belonged to the Indo-European family.",
+    "quiz": [
+      {
+        "question": "Who first deciphered the Hittite language?",
+        "options": ["Jean-François Champollion", "Bedřich Hrozný", "Henry Rawlinson", "Michael Ventris"],
+        "answer": 1
+      },
+      {
+        "question": "What script did the Hittites use for official documents?",
+        "options": ["Greek alphabet", "Egyptian hieroglyphs", "Akkadian cuneiform", "Phoenician script"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "chapter": "Origins",
+    "title": "The Founding of the Hittite Kingdom",
+    "period": "1680–1650 BC",
+    "body": "The effective founder of the Hittite kingdom was Labarna I (also known as Hattusili I), who unified several city-states in central Anatolia in the mid-17th century BC. His grandson Mursili I sacked Babylon around 1595 BC, bringing down the Hammurabi dynasty and announcing the Hittite presence across the entire Near East.",
+    "fact": "Mursili I sacked Babylon around 1595 BC, destroying the dynasty of Hammurabi.",
+    "quiz": [
+      {
+        "question": "Who is regarded as the effective founder of the Hittite kingdom?",
+        "options": ["Mursili I", "Labarna I", "Suppiluliuma I", "Tudhaliya IV"],
+        "answer": 1
+      },
+      {
+        "question": "Which city did Mursili I sack?",
+        "options": ["Ashur", "Ur", "Babylon", "Nineveh"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "chapter": "Geography",
+    "title": "The Capital: Hattusa",
+    "period": "1650–1180 BC",
+    "body": "Hattusa was the capital of the Hittite Empire, located near modern-day Boğazkale in central Turkey. Situated on a plateau approximately 1,000 meters above sea level, it was well-suited for defense, with city walls spanning a total circumference of about 8 kilometers. In 1906, German archaeologist Hugo Winckler discovered a massive cuneiform archive at the site.",
+    "fact": "The ruins of Hattusa were inscribed as a UNESCO World Heritage Site in 1986.",
+    "quiz": [
+      {
+        "question": "In which modern country is the Hittite capital of Hattusa located?",
+        "options": ["Iraq", "Syria", "Turkey", "Iran"],
+        "answer": 2
+      },
+      {
+        "question": "Who discovered the massive archive at Hattusa?",
+        "options": ["Heinrich Schliemann", "Hugo Winckler", "Leonard Woolley", "Arthur Evans"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "chapter": "Geography",
+    "title": "The Extent of Hittite Territory",
+    "period": "1350–1220 BC",
+    "body": "The Hittite Empire reached its greatest territorial extent under Suppiluliuma I and his successors. It stretched westward to the Aegean coast, southward into northern Syria and the Levant, and eastward beyond the Euphrates into former Mitanni territory. This vast domain was governed efficiently through a system of vassal states.",
+    "fact": "At its peak, the Hittite Empire controlled most of Anatolia and northern Syria.",
+    "quiz": [
+      {
+        "question": "Which king achieved the greatest territorial extent of the Hittite Empire?",
+        "options": ["Mursili I", "Hattusili III", "Suppiluliuma I", "Labarna I"],
+        "answer": 2
+      },
+      {
+        "question": "Which region did the Hittites expand into to the south?",
+        "options": ["Mainland Egypt", "Northern Syria", "Southern Mesopotamia", "The Arabian Peninsula"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "chapter": "Geography",
+    "title": "Trade Routes and the Economy",
+    "period": "1750–1180 BC",
+    "body": "The Hittites leveraged Anatolia's geographic advantages to control trade routes in all directions. They inherited the trading network of Kanesh (modern Kültepe), previously used by Assyrian merchants. Key trade goods included tin, copper, silver, and textiles, enabling the Hittites to serve as a vital commercial hub linking the Mesopotamian and Aegean worlds.",
+    "fact": "Kanesh (Kültepe), home to an Assyrian merchant colony, is where the earliest written records in Anatolia were found.",
+    "quiz": [
+      {
+        "question": "What was the major pre-Hittite trading center in Anatolia?",
+        "options": ["Hattusa", "Kanesh", "Troy", "Miletus"],
+        "answer": 1
+      },
+      {
+        "question": "Which of the following was NOT a major Hittite trade good?",
+        "options": ["Tin", "Copper", "Silk", "Textiles"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "chapter": "Geography",
+    "title": "Natural Environment and Agriculture",
+    "period": "1750–1180 BC",
+    "body": "The central Anatolian plateau has a dry continental climate, and the Hittites built irrigation systems and reservoirs to boost agricultural productivity. Barley and wheat were the principal crops, and grapes and olives were also cultivated. Hittite texts frequently mention droughts and famines, which were linked to the instability of the empire's final years.",
+    "fact": "Late Hittite documents include appeals to Egypt requesting grain shipments to alleviate food shortages.",
+    "quiz": [
+      {
+        "question": "What were the main crops of the Hittites?",
+        "options": ["Rice and beans", "Barley and wheat", "Corn and potatoes", "Millet and sorghum"],
+        "answer": 1
+      },
+      {
+        "question": "Which country did the Hittites request grain from during food shortages?",
+        "options": ["Assyria", "Babylon", "Egypt", "Mycenae"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "chapter": "Military",
+    "title": "Pioneers of Iron Technology",
+    "period": "1400–1180 BC",
+    "body": "The Hittites are known as one of the first peoples to develop practical iron smelting techniques. However, iron was actually treated as a precious ceremonial metal, and bronze remained the primary material for military weapons. The Hittites guarded their iron smelting technology as a state secret and strictly controlled its export.",
+    "fact": "A letter from a Hittite king to an Egyptian pharaoh mentions an iron dagger as a gift.",
+    "quiz": [
+      {
+        "question": "How was iron primarily used in the Hittite Empire?",
+        "options": ["Mass weapon production", "Building material", "A precious ceremonial metal", "Currency substitute"],
+        "answer": 2
+      },
+      {
+        "question": "What was the main material of Hittite military weapons?",
+        "options": ["Iron", "Bronze", "Stone", "Copper"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "chapter": "Military",
+    "title": "The Hittite Chariot Corps",
+    "period": "1400–1180 BC",
+    "body": "The Hittite chariot was one of the most powerful weapon systems in the ancient Near East. Hittite chariots carried a crew of three — a driver, a shield-bearer, and a spearman — giving them superior offensive capability compared to the Egyptian two-man chariots. The chariots were built on light wooden frames with leather-covered wheels and were drawn by two horses.",
+    "fact": "At the Battle of Kadesh, the Hittites reportedly deployed approximately 3,500 chariots.",
+    "quiz": [
+      {
+        "question": "How many crew members rode in a Hittite chariot?",
+        "options": ["1", "2", "3", "4"],
+        "answer": 2
+      },
+      {
+        "question": "What advantage did Hittite chariots have over Egyptian ones?",
+        "options": ["Speed", "Greater offensive power due to a shield-bearer", "Number of wheels", "Number of horses"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "chapter": "Military",
+    "title": "Military Organization and Conscription",
+    "period": "1400–1180 BC",
+    "body": "The Hittite military consisted of a central army under the king's direct command and auxiliary forces provided by vassal states. In peacetime, a conscription system drafted farmers during wartime, though a professional warrior class also existed. Vassal treaties explicitly stipulated military support obligations, requiring vassal states to provide troops in times of war.",
+    "fact": "The Hittite law code prescribed a feudal obligation system where military service could be exchanged for land tenure.",
+    "quiz": [
+      {
+        "question": "Who held supreme command of the Hittite army?",
+        "options": ["A general", "The king", "A priest", "The senate"],
+        "answer": 1
+      },
+      {
+        "question": "What were vassal states obligated to provide under Hittite treaties?",
+        "options": ["Participation in religious rites", "Military support", "Cultural exchange", "Trade monopolies"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "chapter": "Military",
+    "title": "The Battle of Kadesh",
+    "period": "1274 BC",
+    "body": "The Battle of Kadesh, fought around 1274 BC between Hittite King Muwatalli II and Egyptian Pharaoh Ramesses II, was one of the largest chariot battles in the ancient world. Fought near the Orontes River in modern-day Syria, both sides claimed victory, but the outcome was effectively a draw.",
+    "fact": "The Battle of Kadesh is one of the earliest battles in history to be recorded in detail.",
+    "quiz": [
+      {
+        "question": "Which Hittite king led the forces at the Battle of Kadesh?",
+        "options": ["Suppiluliuma I", "Hattusili III", "Muwatalli II", "Tudhaliya IV"],
+        "answer": 2
+      },
+      {
+        "question": "What was the outcome of the Battle of Kadesh?",
+        "options": ["Decisive Hittite victory", "Decisive Egyptian victory", "Effective draw", "Halted by third-party intervention"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "chapter": "Military",
+    "title": "Mercenaries and Allied Forces",
+    "period": "1400–1180 BC",
+    "body": "In addition to their own troops, the Hittites employed various mercenaries and allied forces. They hired or formed alliances with neighboring peoples such as the Kaska and the Lukka (ancestors of the Lycians) to bolster their military strength. According to Egyptian records, more than 16 allied and vassal states fought on the Hittite side at the Battle of Kadesh.",
+    "fact": "According to Egyptian records, more than 16 allied states participated on the Hittite side at the Battle of Kadesh.",
+    "quiz": [
+      {
+        "question": "Which people were NOT employed as mercenaries by the Hittites?",
+        "options": ["Kaska", "Lukka", "Persians", "Neighboring Anatolian tribes"],
+        "answer": 2
+      },
+      {
+        "question": "How many allied states fought on the Hittite side at Kadesh?",
+        "options": ["5 or fewer", "About 10", "More than 16", "More than 30"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "chapter": "Diplomacy",
+    "title": "The Egyptian-Hittite Peace Treaty",
+    "period": "1259 BC",
+    "body": "The treaty concluded around 1259 BC between Hittite King Hattusili III and Egyptian Pharaoh Ramesses II is recognized as the earliest known international peace treaty in history. It included provisions for mutual non-aggression, a defensive alliance, and the extradition of fugitives, and was written in both Akkadian and Egyptian.",
+    "fact": "A replica of this treaty is displayed at the United Nations headquarters in New York as a symbol of international diplomacy.",
+    "quiz": [
+      {
+        "question": "Which Hittite king signed the peace treaty with Egypt?",
+        "options": ["Muwatalli II", "Hattusili III", "Suppiluliuma I", "Mursili II"],
+        "answer": 1
+      },
+      {
+        "question": "Which of the following was NOT included in the treaty?",
+        "options": ["Mutual non-aggression", "Extradition of fugitives", "Territorial cession", "Defensive alliance"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "chapter": "Diplomacy",
+    "title": "The Amarna Letters",
+    "period": "1360–1330 BC",
+    "body": "The clay tablets discovered at Amarna in Egypt vividly reveal the diplomatic relations among ancient Near Eastern states including the Hittites. Kings of the Hittites, Egypt, Babylon, Mitanni, and other powers exchanged letters written in Akkadian to discuss alliances, trade, and royal marriages. These letters illuminate the complexity of the international order at the time.",
+    "fact": "The Amarna Letters comprise approximately 382 clay tablets and are the most important primary source for ancient Near Eastern diplomacy.",
+    "quiz": [
+      {
+        "question": "In which country were the Amarna Letters discovered?",
+        "options": ["Turkey", "Iraq", "Egypt", "Syria"],
+        "answer": 2
+      },
+      {
+        "question": "What was the common diplomatic language used in the Amarna Letters?",
+        "options": ["Egyptian", "Hittite", "Akkadian", "Sumerian"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "chapter": "Diplomacy",
+    "title": "Tribute and Trade Diplomacy",
+    "period": "1400–1180 BC",
+    "body": "The Hittites sustained their imperial economy by demanding regular tribute from vassal states. Tribute included gold, silver, copper, textiles, and livestock. At the same time, they engaged in gift-exchange diplomacy with rival great powers (Egypt, Babylon, Assyria), which served both as a sign of mutual respect and a practical means of trade.",
+    "fact": "Hittite treaty documents specify in detail the types and quantities of tribute that vassal states were required to deliver.",
+    "quiz": [
+      {
+        "question": "What did the Hittites demand from their vassal states?",
+        "options": ["Military support and tribute", "Religious conversion", "Linguistic unification", "Royal hostages"],
+        "answer": 0
+      },
+      {
+        "question": "What form of diplomacy did the Hittites practice with rival great powers?",
+        "options": ["Tributary relations", "Gift exchange", "Military threats", "Economic blockades"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "chapter": "Diplomacy",
+    "title": "Royal Marriage Diplomacy",
+    "period": "1350–1180 BC",
+    "body": "The Hittites actively used political marriages between royal houses to strengthen alliances. The most famous example is the marriage of a daughter of Hattusili III to Ramesses II, which cemented the Egyptian-Hittite peace treaty. Another extraordinary case is the Dahamunzu affair, in which an Egyptian queen requested a Hittite prince as her husband.",
+    "fact": "An Egyptian queen, believed to be the widow of Tutankhamun, sent a letter to the Hittite king requesting a prince to be her husband.",
+    "quiz": [
+      {
+        "question": "Whose daughter married Ramesses II?",
+        "options": ["Muwatalli II", "Suppiluliuma I", "Hattusili III", "Tudhaliya IV"],
+        "answer": 2
+      },
+      {
+        "question": "What did an Egyptian queen request from the Hittites?",
+        "options": ["Military aid", "A prince as her husband", "Gold and jewels", "A peace treaty"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "chapter": "Diplomacy",
+    "title": "The Vassal System and Treaties",
+    "period": "1400–1180 BC",
+    "body": "Rather than directly governing conquered territories, the Hittites preferred indirect rule through a vassal system. They granted vassal kings autonomy while imposing treaties that required loyalty oaths, military support, and tribute obligations. These treaties had a distinctive structure that invoked the gods as witnesses and included formulaic curses and blessings.",
+    "fact": "Some scholars believe that the format of Hittite vassal treaties influenced the covenant forms found in the Old Testament.",
+    "quiz": [
+      {
+        "question": "How did the Hittites govern their vassal states?",
+        "options": ["Direct rule", "Indirect rule through treaties", "Full autonomy", "Military occupation"],
+        "answer": 1
+      },
+      {
+        "question": "What was a distinctive element of Hittite vassal treaties?",
+        "options": ["Democratic voting procedures", "Invoking gods as witnesses", "Monetary reparation clauses", "Regular conference provisions"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "chapter": "Culture",
+    "title": "Cuneiform and the Culture of Record-Keeping",
+    "period": "1650–1180 BC",
+    "body": "The Hittites adopted cuneiform script from Mesopotamia for their official records. Over 30,000 clay tablets were discovered in the royal archive at Hattusa, written in more than eight languages including Hittite, Akkadian, Sumerian, Hurrian, and Luwian. This reflects the multilingual character of Hittite society.",
+    "fact": "The clay tablets found in the Hattusa archive were written in more than eight languages.",
+    "quiz": [
+      {
+        "question": "Approximately how many clay tablets were found at Hattusa?",
+        "options": ["About 100", "About 3,000", "More than 30,000", "About 1,000,000"],
+        "answer": 2
+      },
+      {
+        "question": "How many languages are represented in the Hittite archive?",
+        "options": ["One language", "3", "More than 8", "More than 20"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "chapter": "Culture",
+    "title": "Contents of the Clay Tablet Documents",
+    "period": "1650–1180 BC",
+    "body": "The clay tablets discovered at Hattusa contain an extraordinarily diverse range of content, including royal annals, treaties, laws, religious rituals, myths, medical prescriptions, and a horse training manual. The Kikkuli horse training text is the oldest surviving animal training manual in the world, describing systematic training methods for chariot horses in detail.",
+    "fact": "The Kikkuli horse training text is the world's oldest surviving animal training manual.",
+    "quiz": [
+      {
+        "question": "What kind of document is the Kikkuli horse training text?",
+        "options": ["A religious ritual text", "A chariot horse training manual", "A diplomatic letter", "A legal document"],
+        "answer": 1
+      },
+      {
+        "question": "Which of the following was NOT found among the Hattusa clay tablets?",
+        "options": ["Treaties", "Medical prescriptions", "Navigation manuals", "Religious rituals"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "chapter": "Culture",
+    "title": "The Hittite Law Code",
+    "period": "1650–1180 BC",
+    "body": "The Hittite law code is an ancient legal system comprising approximately 200 provisions and stands alongside the Code of Hammurabi as one of the most important legal codes of the ancient Near East. Unlike Hammurabi's 'eye for an eye' principle, the Hittite law code prescribed relatively lenient punishments centered on restitution and compensation. Even homicide was often resolved through monetary compensation to the victim's family rather than execution.",
+    "fact": "The Hittite law code was a rare ancient legal system that favored monetary restitution over capital punishment.",
+    "quiz": [
+      {
+        "question": "What was the distinctive feature of the Hittite law code?",
+        "options": ["Strict capital punishment", "Restitution and compensation", "Religious law", "Absence of customary law"],
+        "answer": 1
+      },
+      {
+        "question": "Which Mesopotamian law code is often compared to the Hittite law code?",
+        "options": ["Code of Ur-Nammu", "Code of Hammurabi", "Assyrian law code", "Roman law"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "chapter": "Culture",
+    "title": "Architecture and Urban Planning",
+    "period": "1400–1180 BC",
+    "body": "Hittite architecture is exemplified by its massive stone walls and gates. The Lion Gate, King's Gate, and Sphinx Gate at Hattusa demonstrate superb stone-masonry, while the postern tunnel beneath Yerkapı (an artificial earthen rampart) is a masterpiece of military engineering. The rock sanctuary of Yazılıkaya is a distinctive religious structure carved into natural rock formations.",
+    "fact": "The postern tunnel at Yerkapı in Hattusa is approximately 70 meters long, running beneath the city walls as a military passageway.",
+    "quiz": [
+      {
+        "question": "Which of the following is NOT a famous gate of Hattusa?",
+        "options": ["Lion Gate", "King's Gate", "Ishtar Gate", "Sphinx Gate"],
+        "answer": 2
+      },
+      {
+        "question": "What type of structure is Yazılıkaya?",
+        "options": ["A palace", "A rock sanctuary", "A granary", "A military fortress"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "chapter": "Religion",
+    "title": "The Land of a Thousand Gods",
+    "period": "1750–1180 BC",
+    "body": "The Hittite Empire was known as 'the Land of a Thousand Gods' due to the vast number of deities it venerated. The Hittites displayed remarkable religious tolerance by absorbing the gods of conquered peoples into their own pantheon. Major deities included the Storm God Teshub (Tarhunta), the Sun Goddess of Arinna, and the war god Sharruma, with significant Hurrian religious influence.",
+    "fact": "Hittite kings used the title 'My Sun,' serving as intermediaries between gods and humans.",
+    "quiz": [
+      {
+        "question": "Who was the chief male deity of the Hittites?",
+        "options": ["Marduk", "Teshub (Tarhunta)", "Amun", "Zeus"],
+        "answer": 1
+      },
+      {
+        "question": "What was a defining characteristic of Hittite religion?",
+        "options": ["Monotheism", "Absorption of conquered peoples' gods", "Atheism", "Exclusive ancestor worship"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "chapter": "Religion",
+    "title": "Religious Rituals and Festivals",
+    "period": "1400–1180 BC",
+    "body": "The Hittites observed numerous religious festivals throughout the year, with the king serving as high priest and personally presiding over ceremonies. The AN.TAH.ŠUM festival (spring festival) and the nuntarriyashas festival (autumn festival) were the most important, lasting several weeks as the king made pilgrimages to temples across the realm. Rituals included animal sacrifices, libations, music, and dance.",
+    "fact": "The king's religious duties were so extensive that they sometimes delayed military campaigns.",
+    "quiz": [
+      {
+        "question": "What was the name of the Hittite spring festival?",
+        "options": ["Nuntarriyashas", "AN.TAH.ŠUM", "Akitu", "Opet"],
+        "answer": 1
+      },
+      {
+        "question": "Who presided over Hittite religious ceremonies?",
+        "options": ["The high priest", "The king", "The queen", "The senate"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "chapter": "Religion",
+    "title": "Oracles and Divination",
+    "period": "1650–1180 BC",
+    "body": "The Hittites relied heavily on oracles when making important decisions. They employed various methods of divination, including the observation of bird flight (augury), examination of animal entrails (extispicy), and the observation of snake behavior. Consulting oracles to ascertain divine will was an essential procedure for matters of state such as military campaigns, royal succession, and the treatment of illness.",
+    "fact": "Hundreds of oracle queries and responses are recorded on Hittite clay tablets.",
+    "quiz": [
+      {
+        "question": "Which divination method was NOT used by the Hittites?",
+        "options": ["Observation of bird flight", "Astrology", "Examination of animal entrails", "Observation of snake behavior"],
+        "answer": 1
+      },
+      {
+        "question": "When were oracles primarily consulted in the Hittite Empire?",
+        "options": ["For daily farming tasks", "When making major state decisions", "For entertainment", "During commercial transactions"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "chapter": "Religion",
+    "title": "Hittite Mythology",
+    "period": "1650–1180 BC",
+    "body": "Hittite mythology was strongly influenced by the Hurrians, with the Kumarbi cycle being the most prominent example. In this myth, Kumarbi (the grain god) castrates the sky god Anu and seizes the throne — a story strikingly similar to the Greek myth of Cronus castrating Uranus. The myth of the dragon Illuyanka's battle with the Storm God is also well known.",
+    "fact": "Scholars believe the Kumarbi myth influenced Hesiod's Theogony in Greek literature.",
+    "quiz": [
+      {
+        "question": "Which Greek myth is similar to the Kumarbi myth?",
+        "options": ["The Trojan War", "Cronus castrating Uranus", "The Odyssey", "The Twelve Labors of Heracles"],
+        "answer": 1
+      },
+      {
+        "question": "What monster battles the Storm God in Hittite mythology?",
+        "options": ["Minotaur", "Illuyanka", "Tiamat", "Apophis"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "chapter": "Fall",
+    "title": "The Bronze Age Collapse",
+    "period": "1200–1150 BC",
+    "body": "Around 1200 BC, a catastrophic wave of collapse swept through the major civilizations of the eastern Mediterranean. The Hittite Empire was one of the principal victims of this 'Bronze Age Collapse.' The causes are believed to have been a combination of climate change-induced drought, disruption of trade networks, internal political instability, and external invasions.",
+    "fact": "The collapse around 1200 BC destroyed multiple civilizations simultaneously, including the Hittites, Mycenaeans, and Ugarit.",
+    "quiz": [
+      {
+        "question": "When did the Bronze Age Collapse occur?",
+        "options": ["Around 2000 BC", "Around 1200 BC", "Around 800 BC", "Around 500 BC"],
+        "answer": 1
+      },
+      {
+        "question": "Which of the following is NOT considered a cause of the Bronze Age Collapse?",
+        "options": ["Climate change", "Disruption of trade networks", "Continental submersion due to volcanic eruption", "External invasions"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "chapter": "Fall",
+    "title": "The Sea Peoples Invasions",
+    "period": "1200–1150 BC",
+    "body": "The Sea Peoples is a collective term for various unidentified groups that raided the eastern Mediterranean around 1200 BC. According to Egyptian records, they destroyed the Hittites, Ugarit, and Cyprus before invading Egypt, where they were repelled by Ramesses III. The exact origins and identity of the Sea Peoples remain a subject of scholarly debate.",
+    "fact": "Pharaoh Ramesses III, who defeated the Sea Peoples, recorded the battles on the walls of his mortuary temple at Medinet Habu.",
+    "quiz": [
+      {
+        "question": "Which Egyptian pharaoh repelled the Sea Peoples?",
+        "options": ["Ramesses II", "Thutmose III", "Ramesses III", "Amenhotep III"],
+        "answer": 2
+      },
+      {
+        "question": "Which statement about the Sea Peoples is correct?",
+        "options": ["A single ethnic group", "Their identity has been clearly established", "Various unidentified groups", "Nomads from Asia"],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "chapter": "Fall",
+    "title": "The Neo-Hittite Kingdoms",
+    "period": "1180–700 BC",
+    "body": "After the fall of the Hittite Empire, several Neo-Hittite petty kingdoms emerged in northern Syria and southeastern Anatolia. Carchemish, Melid, and Sam'al were among the most prominent, and they continued to use Hittite cultural traditions and Luwian hieroglyphs. These kingdoms were gradually conquered by the Assyrian Empire during the 8th and 7th centuries BC.",
+    "fact": "Carchemish was the most powerful of the Neo-Hittite kingdoms and served as the last bastion of Hittite culture.",
+    "quiz": [
+      {
+        "question": "Which was a prominent Neo-Hittite city?",
+        "options": ["Hattusa", "Babylon", "Carchemish", "Nineveh"],
+        "answer": 2
+      },
+      {
+        "question": "Which empire ultimately conquered the Neo-Hittite kingdoms?",
+        "options": ["The Persian Empire", "The Assyrian Empire", "Egypt", "Greece"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "chapter": "Fall",
+    "title": "The Legacy of the Hittites",
+    "period": "1180 BC–Present",
+    "body": "Although the Hittite Empire fell, its legacy profoundly influenced later civilizations. Notable contributions include the spread of iron smelting technology, the precedent of international treaties, and essential source material for the study of Indo-European languages. Forgotten until the 19th century, the Hittites were rediscovered through archaeological excavations and are now a central research topic in ancient Near Eastern studies.",
+    "fact": "The Hittites were a nearly forgotten civilization until the excavations at Boğazkale brought them back to light in the late 19th century.",
+    "quiz": [
+      {
+        "question": "Which of the following is NOT part of the Hittite legacy?",
+        "options": ["Spread of iron technology", "Precedent for international treaties", "Invention of the alphabet", "Source material for Indo-European language studies"],
+        "answer": 2
+      },
+      {
+        "question": "When was the Hittite civilization rediscovered?",
+        "options": ["15th century", "17th century", "Late 19th century", "Late 20th century"],
+        "answer": 2
+      }
+    ]
+  }
+]
