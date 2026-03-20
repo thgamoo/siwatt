@@ -3,7 +3,7 @@ import { initReactI18next } from 'react-i18next'
 import ko from './ko.json'
 import en from './en.json'
 
-const saved = localStorage.getItem('siwatt_lang') || 'ko'
+const saved = localStorage.getItem('siwatt_lang') || 'en'
 
 i18n.use(initReactI18next).init({
   resources: {
@@ -11,7 +11,7 @@ i18n.use(initReactI18next).init({
     en: { translation: en },
   },
   lng: saved,
-  fallbackLng: 'ko',
+  fallbackLng: 'en',
   interpolation: { escapeValue: false },
 })
 
