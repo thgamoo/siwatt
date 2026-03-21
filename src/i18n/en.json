@@ -12,6 +12,7 @@
     "startQuiz": "Start Quiz",
     "passed": "Passed ✓",
     "nextTomorrow": "Next card unlocks tomorrow",
+    "nextUnlocked": "Next card is now unlocked!",
     "bookmark": "Bookmark",
     "unbookmark": "Remove bookmark"
   },

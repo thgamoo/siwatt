@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useSiwattStore } from '../store/useSiwattStore'
-import { getTodayCardIndex, isCardUnlocked, daysUntilUnlock } from '../lib/dateUtils'
+import { isCardUnlocked, daysUntilUnlock } from '../lib/dateUtils'
 import Card from '../components/Card'
 import CardLocked from '../components/CardLocked'
 import { useCards } from '../lib/useCards'
@@ -13,7 +13,6 @@ export default function Home() {
     init()
   }, [init])
 
-  const todayIndex = getTodayCardIndex()
   const card = cardsData.find((c) => c.id === currentCard)
   const unlocked = isCardUnlocked(currentCard, unlockedUntil)
 
@@ -28,7 +27,7 @@ export default function Home() {
     <div className="pt-4">
       {/* Card display */}
       {card && unlocked ? (
-        <Card card={card} isToday={currentCard === todayIndex} />
+        <Card card={card} />
       ) : (
         <CardLocked daysLeft={daysUntilUnlock(currentCard, unlockedUntil)} />
       )}

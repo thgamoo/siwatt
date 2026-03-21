@@ -15,10 +15,9 @@ interface CardData {
 
 interface CardProps {
   card: CardData
-  isToday: boolean
 }
 
-export default function Card({ card, isToday }: CardProps) {
+export default function Card({ card }: CardProps) {
   const { t } = useTranslation()
   const [showQuiz, setShowQuiz] = useState(false)
   const { quizPassed, bookmarks, toggleBookmark, passQuiz } = useSiwattStore()
@@ -65,7 +64,7 @@ export default function Card({ card, isToday }: CardProps) {
         </div>
 
         {/* Quiz area */}
-        {isToday && !isPassed && !showQuiz && (
+        {!isPassed && !showQuiz && (
           <button
             onClick={() => setShowQuiz(true)}
             className="w-full py-3 bg-brand text-white rounded-xl font-medium hover:bg-brand-dark transition-colors"
@@ -77,9 +76,7 @@ export default function Card({ card, isToday }: CardProps) {
         {isPassed && (
           <div className="text-center py-3 bg-emerald-50 text-emerald-600 rounded-xl font-medium">
             {t('card.passed')}
-            {isToday && (
-              <p className="text-xs mt-1 text-emerald-500">{t('card.nextTomorrow')}</p>
-            )}
+            <p className="text-xs mt-1 text-emerald-500">{t('card.nextUnlocked')}</p>
           </div>
         )}
 
