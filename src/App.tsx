@@ -3,7 +3,7 @@ import Nav from './components/Nav'
 import ProgressBar from './components/ProgressBar'
 import Home from './pages/Home'
 import TimelinePage from './pages/TimelinePage'
-import Bookmarks from './pages/Bookmarks'
+import ScriptPage from './pages/ScriptPage'
 
 export default function App() {
   return (
@@ -13,8 +13,8 @@ export default function App() {
       <main className="flex-1 px-4 pb-8 max-w-lg mx-auto w-full">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/script" element={<ScriptPage />} />
           <Route path="/timeline" element={<TimelinePage />} />
-          <Route path="/bookmarks" element={<Bookmarks />} />
         </Routes>
       </main>
     </>

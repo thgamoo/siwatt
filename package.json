@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/noto-sans-anatolian-hieroglyphs": "^5.2.6",
+    "@fontsource/noto-sans-cuneiform": "^5.2.6",
     "date-fns": "^4.1.0",
     "i18next": "^25.8.20",
     "react": "^19.2.4",

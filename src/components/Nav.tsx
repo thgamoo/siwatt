@@ -5,9 +5,9 @@ export default function Nav() {
   const { t, i18n } = useTranslation()
 
   const links = [
-    { to: '/', label: t('nav.today') },
+    { to: '/', label: t('nav.cards') },
+    { to: '/script', label: t('nav.script') },
     { to: '/timeline', label: t('nav.timeline') },
-    { to: '/bookmarks', label: t('nav.bookmarks') },
   ]
 
   function toggleLang() {

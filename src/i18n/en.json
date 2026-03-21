@@ -1,8 +1,8 @@
 {
   "nav": {
-    "today": "Today",
-    "timeline": "Timeline",
-    "bookmarks": "Bookmarks"
+    "cards": "Cards",
+    "script": "Script",
+    "timeline": "Timeline"
   },
   "progress": {
     "label": "Progress"
@@ -12,9 +12,7 @@
     "startQuiz": "Start Quiz",
     "passed": "Passed ✓",
     "nextTomorrow": "Next card unlocks tomorrow",
-    "nextUnlocked": "Next card is now unlocked!",
-    "bookmark": "Bookmark",
-    "unbookmark": "Remove bookmark"
+    "nextUnlocked": "Next card is now unlocked!"
   },
   "locked": {
     "daysLeft": "Unlocks in {{days}} days",
@@ -28,8 +26,22 @@
     "title": "Hittite Timeline",
     "range": "1750 BC → 700 BC"
   },
-  "bookmarksPage": {
-    "title": "Bookmarks",
-    "empty": "Tap ★ on a card to save it"
+  "script": {
+    "cuneiform": "Cuneiform",
+    "hieroglyph": "Luwian Hieroglyphs",
+    "cuneiformDesc": "Also called Ḫattusili script. Borrowed from Mesopotamia, used by palace scribes for official documents and diplomacy on clay tablets.",
+    "hieroglyphDesc": "Also called Anatolian Hieroglyphs. Native script, more widely accessible than cuneiform, used on monuments, seals, and administrative documents.",
+    "vowels": "Vowels",
+    "syllables": "Syllables",
+    "syllablesVC": "Syllables (VC)",
+    "syllablesCV": "Syllables (CV)",
+    "syllablesCVC": "Syllables (CVC)",
+    "logograms": "Logograms",
+    "mastered": "mastered",
+    "tapHint": "Tap a card to flip it",
+    "startQuiz": "Start Quiz",
+    "whatIsThis": "What is this sign?",
+    "quizDone": "Well done!",
+    "back": "Go Back"
   }
 }

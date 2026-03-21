@@ -20,9 +20,8 @@ interface CardProps {
 export default function Card({ card }: CardProps) {
   const { t } = useTranslation()
   const [showQuiz, setShowQuiz] = useState(false)
-  const { quizPassed, bookmarks, toggleBookmark, passQuiz } = useSiwattStore()
+  const { quizPassed, passQuiz } = useSiwattStore()
   const isPassed = quizPassed.includes(card.id)
-  const isBookmarked = bookmarks.includes(card.id)
 
   return (
     <div className="bg-white rounded-2xl shadow-[0_2px_16px_rgba(0,0,0,0.07)] overflow-hidden">
@@ -36,13 +35,6 @@ export default function Card({ card }: CardProps) {
             #{card.id} / 30
           </span>
         </div>
-        <button
-          onClick={() => toggleBookmark(card.id)}
-          className="text-xl leading-none"
-          aria-label={isBookmarked ? t('card.unbookmark') : t('card.bookmark')}
-        >
-          {isBookmarked ? '★' : '☆'}
-        </button>
       </div>
 
       {/* Body */}

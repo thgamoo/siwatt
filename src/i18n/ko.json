@@ -1,8 +1,8 @@
 {
   "nav": {
-    "today": "오늘의 카드",
-    "timeline": "타임라인",
-    "bookmarks": "북마크"
+    "cards": "카드",
+    "script": "문자",
+    "timeline": "타임라인"
   },
   "progress": {
     "label": "학습 진행도"
@@ -12,9 +12,7 @@
     "startQuiz": "퀴즈 풀기",
     "passed": "완료 ✓",
     "nextTomorrow": "내일 다음 카드가 열립니다",
-    "nextUnlocked": "다음 카드가 열렸습니다!",
-    "bookmark": "북마크",
-    "unbookmark": "북마크 해제"
+    "nextUnlocked": "다음 카드가 열렸습니다!"
   },
   "locked": {
     "daysLeft": "{{days}}일 후 열립니다",
@@ -28,8 +26,22 @@
     "title": "히타이트 타임라인",
     "range": "BC 1750 → BC 700"
   },
-  "bookmarksPage": {
-    "title": "북마크",
-    "empty": "카드에서 ★를 눌러 저장하세요"
+  "script": {
+    "cuneiform": "쐐기문자",
+    "hieroglyph": "상형문자",
+    "cuneiformDesc": "하투실리(Ḫattusili) 문자라고도 불림. 메소포타미아에서 차용한 문자로, 궁정 서기관이 점토판에 공문서·외교문서를 기록.",
+    "hieroglyphDesc": "루위어 상형문자(Luwian Hieroglyphs)라고도 불림. 히타이트 토착 문자로, 쐐기문자보다 대중적이며 석비·인장·행정 문서에 폭넓게 사용.",
+    "vowels": "모음",
+    "syllables": "음절",
+    "syllablesVC": "음절 (VC)",
+    "syllablesCV": "음절 (CV)",
+    "syllablesCVC": "음절 (CVC)",
+    "logograms": "표의문자",
+    "mastered": "완료",
+    "tapHint": "카드를 탭하면 뒤집어집니다",
+    "startQuiz": "퀴즈 풀기",
+    "whatIsThis": "이 문자의 음가는?",
+    "quizDone": "잘했어요!",
+    "back": "돌아가기"
   }
 }

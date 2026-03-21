@@ -8,6 +8,12 @@ importers:
 
   .:
     dependencies:
+      '@fontsource/noto-sans-anatolian-hieroglyphs':
+        specifier: ^5.2.6
+        version: 5.2.6
+      '@fontsource/noto-sans-cuneiform':
+        specifier: ^5.2.6
+        version: 5.2.6
       date-fns:
         specifier: ^4.1.0
         version: 4.1.0
@@ -192,6 +198,12 @@ packages:
   '@eslint/plugin-kit@0.4.1':
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@fontsource/noto-sans-anatolian-hieroglyphs@5.2.6':
+    resolution: {integrity: sha512-9qUHDC7FcEqpGEaCV1W+N0zhvouL7clhzeEdpUhEr5H2fxF05BqVk7NDqLmHjZ/3obketXBmLJtYKZ8jHZIBLg==}
+
+  '@fontsource/noto-sans-cuneiform@5.2.6':
+    resolution: {integrity: sha512-z3rOAUkyPAPOOSAgsaxqPS0AFjCfqgcXUptxwQBx4uGheAnY8wajOxdU1/Z5f1fTu9KJjc2NezWVikvR1liOoQ==}
 
   '@humanfs/core@0.19.1':
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
@@ -1361,6 +1373,10 @@ snapshots:
     dependencies:
       '@eslint/core': 0.17.0
       levn: 0.4.1
+
+  '@fontsource/noto-sans-anatolian-hieroglyphs@5.2.6': {}
+
+  '@fontsource/noto-sans-cuneiform@5.2.6': {}
 
   '@humanfs/core@0.19.1': {}
 

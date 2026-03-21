@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "@fontsource/noto-sans-cuneiform";
+@import "@fontsource/noto-sans-anatolian-hieroglyphs";
 
 @theme {
   --color-brand: #B4722A;
@@ -7,6 +9,7 @@
   --color-brand-text: #7A4A10;
   --font-display: 'Playfair Display', serif;
   --font-body: 'Noto Serif KR', serif;
+  --font-ancient: 'Noto Sans Cuneiform', 'Noto Sans Anatolian Hieroglyphs', sans-serif;
 }
 
 body {
