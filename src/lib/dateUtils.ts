@@ -11,7 +11,8 @@ export function getTodayCardIndex(): number {
 
 export function isCardUnlocked(cardIndex: number, unlockedUntil: number): boolean {
   const todayCard = getTodayCardIndex()
-  return cardIndex <= unlockedUntil + 1 && cardIndex <= todayCard
+  // 퀴즈 통과 → 즉시 다음 카드 공개 OR 하루 경과 → 자동 공개
+  return cardIndex <= unlockedUntil + 1 || cardIndex <= todayCard
 }
 
 export function initStartDate(): string {
@@ -23,9 +24,11 @@ export function initStartDate(): string {
 }
 
 export function daysUntilUnlock(cardIndex: number, unlockedUntil: number): number {
-  const startDate = localStorage.getItem('siwatt_start_date')
-  if (!startDate) return cardIndex - 1
-  const unlockDay = Math.max(cardIndex - 1, unlockedUntil)
-  const today = differenceInCalendarDays(new Date(), parseISO(startDate))
-  return Math.max(unlockDay - today, 0)
+  // 퀴즈로 이미 공개된 경우
+  if (cardIndex <= unlockedUntil + 1) return 0
+  // 날짜로 이미 공개된 경우
+  const todayCard = getTodayCardIndex()
+  if (cardIndex <= todayCard) return 0
+  // 시간 기반 자동 공개까지 남은 일수
+  return cardIndex - todayCard
 }
